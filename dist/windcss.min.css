@@ -1,0 +1,18 @@
+/* Error: $color: var(--color-primary) is not a color.
+ *    ,
+ * 14 |       &:hover { background: darken(var(--color-primary), 10%); }
+ *    |                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ *    '
+ *   src\components\_buttons.scss 14:29  @import
+ *   windcss.scss 12:9                   root stylesheet */
+
+body::before {
+  font-family: "Source Code Pro", "SF Mono", Monaco, Inconsolata, "Fira Mono",
+      "Droid Sans Mono", monospace, monospace;
+  white-space: pre;
+  display: block;
+  padding: 1em;
+  margin-bottom: 1em;
+  border-bottom: 2px solid black;
+  content: "Error: $color: var(--color-primary) is not a color.\a    \2577 \a 14 \2502        &:hover { background: darken(var(--color-primary), 10%); }\d\a    \2502                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\a    \2575 \a   src\\components\\_buttons.scss 14:29  @import\a   windcss.scss 12:9                   root stylesheet";
+}

@@ -1,0 +1,17 @@
+.card {
+    border: 1px solid #e0e0e0;
+    border-radius: var(--radius-base);
+    padding: var(--space-3);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    background: #fff;
+  
+    &-header {
+      font-weight: 600;
+      margin-bottom: var(--space-2);
+    }
+  
+    &-body {
+      font-size: 0.95rem;
+    }
+  }
+  
